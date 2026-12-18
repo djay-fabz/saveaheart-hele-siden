@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="logo/save-a-heart_fane.png" type="image/png" sizes="192x192">
-<link rel="stylesheet" href="stil.css?v=75">
+<link rel="stylesheet" href="stil.css?v=76">
 <style>
 .galleri{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;position:relative;border-radius:var(--r)}.galleri::-webkit-scrollbar{display:none}
 .galleri img{flex:none;width:calc(50% - 8px);aspect-ratio:4/3;height:auto;object-fit:cover;border-radius:var(--r);scroll-snap-align:start}
@@ -311,7 +311,7 @@ function fyldMedPris(p){
   el.className = 'medpris';
   el.innerHTML = `<h3>Det er med i prisen</h3><div class="mp-kat">` +
     f.map((li, k) => li.length ? `<div class="mp-boks"><span class="mp-ikon"><svg viewBox="0 0 24 24" aria-hidden="true">${I[KAT[k][2]]}</svg></span>` +
-      `<h3>${KAT[k][0]}</h3><p>${KAT[k][1]}</p><ul>${li.join('')}</ul>${k === 1 && selvIListen ? `<p class="smaat skitse-spoerg" data-kilde="${esc(selvIListen)}">Skitse, spørg Sanne: projektets egen liste siger, at I møder gæsten i lufthavnen, uden at nævne et gebyr. Er det altid med her?</p>` : ''}</div>` : '').join('') + `</div>` +
+      `<h3>${KAT[k][0]}</h3><p>${KAT[k][1]}</p><ul>${li.join('')}</ul>${k === 1 && selvIListen ? `<p class="smaat skitse-spoerg" data-kilde="${esc(selvIListen)}">Spørgsmål til Sanne: projektets egen liste siger, at I møder gæsten i lufthavnen, uden at nævne et gebyr. Er det altid med her?</p>` : ''}</div>` : '').join('') + `</div>` +
     (ikke ? `<div class="mp-ikke"><p class="mp-fase">Det betaler du selv</p><p class="ind" data-kilde="Husk at du altid er velkommen til at stille spørgsmål under vejs. | Det er derfor vi er her!">Du er altid velkommen til at spørge undervejs. Det er derfor, vi er her.</p><ul>${dele.map(d => { const h = d.hj ? [d.hj, d.k] : hjaelpTil(d.t, p);
       return `<li data-kilde="${esc(d.k)}"><span class="navn">${esc(d.t.charAt(0).toUpperCase() + d.t.slice(1))}</span>${h ? `<p class="mp-hj" data-kilde="${esc(h[1])}">${esc(h[0])}</p>` : ''}</li>`; }).join('')}</ul></div>` : '');
 }
